@@ -1,0 +1,10 @@
+.venv/
+code/
+data/
+runs/
+checkpoints/
+*.pt
+*.log
+__pycache__/
+*.pyc
+.DS_Store
